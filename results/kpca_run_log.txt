@@ -1,0 +1,28 @@
+fold 1/10: FPO kept 11 of 40 components
+fold 2/10: FPO kept 14 of 40 components
+fold 3/10: FPO kept 14 of 40 components
+fold 4/10: FPO kept 15 of 40 components
+fold 5/10: FPO kept 16 of 40 components
+fold 6/10: FPO kept 16 of 40 components
+fold 7/10: FPO kept 13 of 40 components
+fold 8/10: FPO kept 16 of 40 components
+fold 9/10: FPO kept 15 of 40 components
+fold 10/10: FPO kept 18 of 40 components
+
+Classifier Branch      Acc %    F1 %     MCC   Kappa
+LDC        KPCA        87.10   89.74   0.726   0.724
+BLDC       KPCA        90.32   92.50   0.789   0.789
+GMM        KPCA        87.10   90.00   0.718   0.718
+NBC        KPCA        87.10   90.00   0.718   0.718
+DT         KPCA        79.03   84.34   0.531   0.528
+RF         KPCA        69.35   80.41   0.276   0.190
+SVM(RBF)   KPCA        83.87   88.10   0.640   0.633
+LDC        KPCA+FPO    87.10   89.74   0.726   0.724
+BLDC       KPCA+FPO    88.71   91.14   0.756   0.756
+GMM        KPCA+FPO    87.10   89.74   0.726   0.724
+NBC        KPCA+FPO    87.10   89.74   0.726   0.724
+DT         KPCA+FPO    82.26   86.08   0.617   0.616
+RF         KPCA+FPO    80.65   85.71   0.565   0.559
+SVM(RBF)   KPCA+FPO    83.87   87.80   0.642   0.640
+
+saved results/kpca_results.json

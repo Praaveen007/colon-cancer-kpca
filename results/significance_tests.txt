@@ -1,0 +1,4 @@
+Mann-Whitney U (AAO vs FPO): U = 5.0, p = 0.0070
+Mann-Whitney U (KPCA vs FPO): U = 0.0, p = 0.0010
+Mann-Whitney U (KPCA vs AAO): U = 9.0, p = 0.0259
+Friedman (KPCA, AAO, FPO): chi2 = 14.0000, p = 0.0009
